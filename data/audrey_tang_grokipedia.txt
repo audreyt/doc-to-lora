@@ -1,0 +1,49 @@
+Audrey Tang (born April 18, 1981) is a Taiwanese software programmer and politician who served as Minister without Portfolio (2016-2022) and inaugural Minister of Digital Affairs (August 2022-May 2024).
+
+Birth & Background:
+Born in Taipei with congenital heart condition limiting formal schooling. Parents: Lee Ya-ching (co-founded Taiwan's largest consumer cooperative) and Tang Guang-hua (community college pioneer). Self-taught programming prodigy. Came out as transgender in 2005; later adopted non-binary stance.
+
+Major Achievements:
+Contributed significantly to Perl and Haskell programming languages. Named to TIME's 100 most influential people in AI (2023). Received 2025 Right Livelihood Award. World's first openly transgender cabinet member.
+
+Free Software Development:
+Pseudonym: Autrijus Tang. Created over 100 Perl modules via CPAN (2001-2006). Developed Perl Archive Toolkit (PAR) for cross-platform deployment. Spearheaded Pugs project (2005) - Perl 6 implementation in Haskell. Co-developed EtherCalc with VisiCalc inventor Dan Bricklin.
+
+Civic Technology:
+Joined g0v movement (2013) - leaderless collective for government transparency. Developed vTaiwan platform for consensus-building on policies. Used Polis software to identify "coherent blended volition" on issues like Uber regulation.
+
+Government Roles:
+August 2016: Appointed Minister without Portfolio under President Tsai Ing-wen. August 2022: Became inaugural Digital Affairs Minister. May 2024: Tenure ended upon new president's inauguration. October 2024: Appointed Cyber Ambassador-at-Large.
+
+COVID-19 Response:
+Supported Central Epidemic Command Center with open data platforms. Implemented real-time mask distribution tracking via pharmacy database. Decentralized QR code contact tracing with privacy protections. Results: near-zero domestic transmissions (early 2020), less than 1% case fatality rate. Production scaled from 2 million to 20 million masks by May 2020.
+
+Disinformation Countermeasures:
+Prebunking strategies from 2018 onward. Expanded Cofacts platform (LINE-integrated crowdsourced fact-checking). 2023 Alignment Assemblies project for deepfake detection. Achieved 40% drop in undetected disinformation during elections.
+
+Radical Transparency:
+Published 2,000+ meeting transcripts publicly. Posted policy drafts on GitHub for citizen input. Collaborative governance tools increasing trust metrics. 1,000+ meetings and 200,000 interactions by 2019.
+
+Open Data Limitations:
+Persistent gaps in dataset completeness and metadata quality. Bureaucratic resistance slowing releases despite transparency promises. Taiwan lacks comprehensive open data law (relies on executive directives).
+
+Privacy Tensions:
+2021 incident: police accessed CDC SMS tracing data for non-health purposes. QR code systems raised surveillance concerns despite anonymization. Debate between collective resilience vs. individual privacy rights.
+
+Digital Tools Efficacy Questions:
+vTaiwan participation remains limited (350-2,300 per issue). Narrow demographic participation (tech-savvy, urban, higher-income groups). Foreign influence operations persist despite mitigation efforts. 2024 election showed delays in deepfake debunking responses.
+
+Publications & Global Influence:
+Co-authored Plurality: The Future of Collaborative Technology and Democracy (May 2024) with E. Glen Weyl. Advanced framework for decentralized, fork-enabled governance. "Innovative Minds with Audrey Tang" podcast (TaiwanPlus, 2022+). TED talks on digital social innovation and pandemic response. PBS Firing Line interview (October 2025).
+
+International Applications:
+Advised Bowling Green, Kentucky civic participation project (nearly 8,000 residents). Collaborated on California's "Engaged California" platform (launched February 2025). Influenced Japanese Team Mirai (secured House of Councillors seat, July 2025).
+
+Political Philosophy:
+Self-described as "Conservative anarchist" - preserves shared spaces while rejecting top-down coercion. Core Principles: Forking over contentious centralized decision-making. Open-source governance treating digital tools as interoperable infrastructure. Plurality framework enabling decentralized experimentation. Stance against CCP digital authoritarianism. Characterized CCP as exemplifying surveillance-state technology. Warned of Huawei 5G as "Trojan horse" (2020). Emphasized Taiwan's exportable cyber resilience models.
+
+Awards & Recognition:
+Foreign Policy 100 Leading Global Thinkers (2019). TIME 100 Most Influential People in AI (2023). Right Livelihood Award (October 2025) - shared 3 million Swedish kronor. Boston Global Forum World Leader in AI World Society Award (May 2025). Accelerator Fellow, Institute for Ethics in AI, University of Oxford.
+
+Current Position:
+As Cyber Ambassador-at-Large (since October 2024), Tang promotes Taiwan's digital democracy experiences to allied democracies facing authoritarianism and disinformation threats.
